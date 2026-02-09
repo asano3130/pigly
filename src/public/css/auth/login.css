@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #d9c6ff, #ffb6c1);
+}
+
+/* カード */
+.card {
+    background: white;
+    width: 420px;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* ロゴ */
+.logo {
+    font-size: 40px;
+    color: #ff88b7;
+    margin-bottom: 10px;
+}
+
+/* タイトル */
+.title {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* フォーム */
+.form-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+/* エラー */
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* ボタン */
+.submit-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(90deg, #b6a4ff, #ff88b7);
+    color: white;
+    font-size: 16px;
+}
+
+/* 下リンク */
+.link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #4ea3ff;
+    font-size: 14px;
+}

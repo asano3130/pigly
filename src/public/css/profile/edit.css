@@ -1,0 +1,56 @@
+.edit-card {
+    width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.update-btn {
+    background: linear-gradient(45deg, #8e7cff, #ff8dc7);
+    color: white;
+    border: none;
+    padding: 8px 18px;
+}
+
+.back-btn {
+    background: #ddd;
+    padding: 8px 18px;
+}
+
+.delete-btn {
+    margin-top: 15px;
+    color: red;
+    border: none;
+    background: none;
+    font-size: 20px;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}

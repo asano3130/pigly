@@ -1,0 +1,84 @@
+/* ======================
+   header 全体
+====================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+
+/* ======================
+   ロゴ（PiGLy）
+====================== */
+.logo a {
+    font-family: 'Lora', serif;
+    font-size: 40px;
+    letter-spacing: 0.1em;
+    color: #EC87EF;
+    text-decoration: none;
+}
+
+
+/* ======================
+   右ボタンエリア
+====================== */
+.nav-buttons form{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-buttons form {
+    display: inline-flex;
+    margin: 0;
+    width: auto;
+}
+
+.nav-buttons button {
+    width: auto;
+}
+
+
+/* ======================
+   共通ボタン
+====================== */
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: auto;
+    height: 44px;
+    padding: 10px 16px;
+
+    border-radius: 5px;
+    border: 1px solid #CDCDCD;
+    background: #F7F7F7;
+
+    font-family: "Hiragino Kaku Gothic Pro", sans-serif;
+    font-size: 16px;
+    letter-spacing: 0.1em;
+
+    cursor: pointer;
+    text-decoration: none;
+    color: #333;
+}
+
+
+/* hover */
+.btn:hover {
+    background: #eee;
+}
+
+
+/* アイコンサイズ */
+.btn img,
+.btn svg {
+    width: 24px;
+    height: 24px;
+}
